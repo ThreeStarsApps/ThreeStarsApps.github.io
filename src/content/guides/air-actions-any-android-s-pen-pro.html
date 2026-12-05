@@ -1,0 +1,52 @@
+<section id="requirements">
+  <h2>What do you need for Air Actions on any Android device?</h2>
+  <ul>
+    <li><strong>A device running Android 8 or later that supports Bluetooth.</strong> S Pen, Air Actions, or One UI are not required.</li>
+    <li><strong>Air Actions compatible S Pen.</strong> On devices without built-in Air Actions, you will need to purchase an S Pen Pro.</li>
+    <li><strong>PenStar.</strong> Manages the S Pen Pro connection and configures mappings.</li>
+  </ul>
+  <p>Air Actions let you control your device without touching its screen. PenStar can map the pen's button presses and gestures to media controls, navigation, app launches, touch sequences, Tasker tasks, and more.</p>
+  <p>If your device already supports Air Actions with a compatible Bluetooth S Pen, you can keep using that pen. Continue with the <a href="/guides/map-s-pen-button-air-actions/">S Pen button and gesture mapping guide</a>.</p>
+</section>
+
+<section id="set-up-penstar">
+  <h2>Install PenStar and complete setup</h2>
+  <p>Get PenStar from <a href="/penstar/">the PenStar download page</a>, and grant the necessary permissions. Other permissions may be required depend on the actions you choose.</p>
+  <p><strong>Using Shizuku is recommended.</strong> If you plan on using the Last App or Do Not Disturb actions, using Shizuku is recommended. The <a href="/guides/shizuku-setup/">Shizuku setup guide</a> goes into more detail.</p>
+  <p>Everything is managed inside the PenStar app, including pairing and connecting your S Pen Pro.</p>
+</section>
+
+<section id="pair-s-pen-pro">
+  <h2>Pair an S Pen Pro directly in PenStar</h2>
+  <p>The S Pen Pro has a raised <strong>Pen button</strong> for actions and gestures, and a separate <strong>Connection button</strong> next to it for Bluetooth connections. Use the Connection button during pairing.</p>
+  <ol>
+    <li><strong>Charge the S Pen Pro and enable Bluetooth on your Android device.</strong> Keep the pen nearby while connecting.</li>
+    <li><strong>Open the S Pen Pro pairing flow in PenStar and start a search.</strong> Pair through PenStar on devices without built-in Air Actions.</li>
+    <li><strong>Make the pen discoverable.</strong> Press the Connection button once during the search. To enter pairing mode, hold the Connection button for 3 seconds; the LED flashes red, green, and blue.</li>
+    <li><strong>Complete the connection in PenStar.</strong> Follow the app's prompts and press the Connection button when requested to complete the connection. The LED flashes blue when connecting.</li>
+  </ol>
+  <p>The <a href="/penstar/support/#collapseSPenProButtons">S Pen Pro button reference</a> explains discovery, disconnection, and resetting the pen. Samsung also provides a <a href="https://www.samsung.com/us/support/answer/ANS10003227/"> reference for the S Pen Pro</a>.</p>
+</section>
+
+<section id="first-air-action">
+  <h2>Map your first Air Action</h2>
+  <ol>
+    <li><strong>Enable PenStar's service</strong> after completing setup and connecting the pen.</li>
+    <li><strong>Add an App Action.</strong> This is a collection of gesture mappings for one app or a group of apps. Select a media app you use.</li>
+    <li><strong>Assign Click to Play / Pause under Media Control.</strong> Save and enable the App Action.</li>
+    <li><strong>Open the selected app and start playback.</strong> Press the raised Pen button to test your mapping.</li>
+  </ol>
+  <p>Once a click works, add directional gestures, circles, or shake. PenStar supports all S Pen Pro gestures through manual pairing, including in apps that do not implement their own Air Actions. See the <a href="/guides/map-s-pen-button-air-actions/">full mapping guide</a> for gesture choices and App Action collections.</p>
+</section>
+
+<section id="common-questions">
+  <h2>Will this let me write or draw on any screen?</h2>
+  <p>Manual pairing enables remote Air Actions. Writing and drawing with an S Pen still require compatible input hardware in the screen; pairing does not add that hardware.</p>
+</section>
+
+<section id="troubleshooting">
+  <h2>If the pen does not connect or a gesture does not work</h2>
+  <p>Check that the pen is charged, Bluetooth is enabled, and you are using an S Pen Pro. If it is connected to another device, press the Connection button twice to disconnect it, then repeat the pairing steps in PenStar.</p>
+  <p>If the pen connects but an action does not run, check that PenStar's service and your App Action are enabled, that the current app is selected in the App Action, and that all requested permissions are granted. Test a simple click before adding more gestures.</p>
+  <p>See <a href="/penstar/support/">PenStar Support</a> for connection buttons, double-click detection, log access, and background startup. When asking for help, include your device model, Android version, PenStar version, and whether pairing or gesture detection fails.</p>
+</section>

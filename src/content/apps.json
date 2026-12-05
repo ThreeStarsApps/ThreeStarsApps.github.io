@@ -1,0 +1,126 @@
+{
+  "keystar": {
+    "name": "KeyStar",
+    "version": "2.11",
+    "subtitle": "Button Mapper",
+    "title": "Buttons, reimagined.",
+    "description": "Map your Android device's hardware and navigation buttons to the things you do every day, with up to 10 actions per button. Control music, open apps, run Tasker tasks, and build shortcuts that change with the app you're using.",
+    "shortDescription": "Map your Android device's buttons to the things you do every day, with up to 10 actions per button. Control music, open apps, and build shortcuts that change with the app you're using.",
+    "os": "Android 8 or later",
+    "package": "com.threestars.keystar",
+    "apk": "KeyStar 2.11.apk",
+    "paid": "Power and navigation button mapping",
+    "compatibility": [
+      [
+        "Android",
+        "Android 8 or later. Available features can vary by Android version."
+      ],
+      [
+        "Hardware",
+        "If it runs Android, it will run KeyStar."
+      ],
+      [
+        "Permissions",
+        "Notifications and Read Logs are required. Other permissions are optional and requested when using specific features."
+      ],
+      [
+        "License",
+        "Volume button mapping is free. Power and navigation button mapping require a one-time purchase."
+      ]
+    ],
+    "features": [
+      [
+        "Ten ways to press",
+        "Single through quintuple presses, plus a long-press version of each."
+      ],
+      [
+        "Shortcuts for each app",
+        "Use contexts to give the same button different actions in individual apps and on the lock screen."
+      ],
+      [
+        "Dozens of built-in actions",
+        "Open apps, manage media playback, change system settings, launch digital assistants, perform system actions, and more."
+      ],
+      [
+        "Customised actions",
+        "Create your own touch sequences, run custom Tasker tasks, or invoke Android intents."
+      ],
+      [
+        "Keep familiar controls",
+        "Exclude apps such as Camera and Clock so their volume-button controls continue to work normally."
+      ],
+      [
+        "Fine-tune everything",
+        "Adjust standard and long press delays, haptic feedback, volume adjustment speed, and more."
+      ]
+    ],
+    "featureGraphicAlt": "KeyStar button list and Volume Up mapping with app and lock screen contexts",
+    "screenshots": [
+      "KeyStar button list with Volume Up, Volume Down, Side Key, Home, Back, and Recents",
+      "KeyStar Volume Up configuration and action picker with media, torch, system, and Tasker actions",
+      "KeyStar interface showing button mapping settings"
+    ]
+  },
+  "penstar": {
+    "name": "PenStar",
+    "version": "2.61",
+    "subtitle": "S Pen Button Mapper",
+    "title": "Air Actions, wherever.",
+    "description": "Use Air Actions on any Android device with PenStar. No root needed. Customise all 14 S Pen clicks and gestures on a per-app basis to do whatever you want.",
+    "shortDescription": "Use Air Actions on any Android device with PenStar. Customise all 14 S Pen clicks and gestures on a per-app basis to do whatever you want.",
+    "os": "Android 8 or later",
+    "package": "com.threestars.penstar",
+    "apk": "PenStar 2.61.apk",
+    "paid": "More than two App Actions",
+    "compatibility": [
+      [
+        "Android",
+        "Any device running Android 8 or later, including non-Samsung devices. Available actions can vary by Android version."
+      ],
+      [
+        "Hardware",
+        "Without built-in Air Actions, an S Pen Pro is required. With built-in Air Actions, use your compatible Bluetooth S Pen."
+      ],
+      [
+        "Permissions",
+        "Notifications and Accessibility are required. Read Logs is also required for devices with built-in Air Actions. Other permissions are optional and requested when using specific features."
+      ],
+      [
+        "License",
+        "All features and up to two App Actions are free. More than two App Actions require a one-time purchase."
+      ]
+    ],
+    "features": [
+      [
+        "Air Actions on any Android device",
+        "Manually pair an S Pen Pro in PenStar to enable Air Actions, even on devices without built-in support. No root needed."
+      ],
+      [
+        "Air Actions for all apps",
+        "Map all 14 S Pen clicks and Air Action gestures, even in apps without Air Actions support."
+      ],
+      [
+        "Dozens of built-in actions",
+        "Open apps, manage media playback, change system settings, launch digital assistants, perform system actions, and more."
+      ],
+      [
+        "Customised actions",
+        "Create your own touch sequences, run custom Tasker tasks, or invoke Android intents."
+      ],
+      [
+        "Create multiple App Actions",
+        "Create App Actions, which are a set of actions for the buttons and gestures you choose for a collection of apps."
+      ],
+      [
+        "Backup and restore",
+        "Share individual App Actions with others or backup your entire configuration for safekeeping."
+      ]
+    ],
+    "featureGraphicAlt": "PenStar App Actions list and S Pen gesture settings for Shorts",
+    "screenshots": [
+      "PenStar App Actions list with Media, Reading, Shorts, and Web Browsing collections",
+      "PenStar New App Action editor showing app selection, S Pen gestures, and the action picker",
+      "PenStar Shorts App Action collection for Instagram and YouTube with click and directional touch sequences"
+    ]
+  }
+}
