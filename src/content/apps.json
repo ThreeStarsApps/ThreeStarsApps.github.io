@@ -1,14 +1,14 @@
 {
   "keystar": {
     "name": "KeyStar",
-    "version": "2.11",
+    "version": "2.2",
     "subtitle": "Button Mapper",
     "title": "Buttons, reimagined.",
     "description": "Map your Android device's hardware and navigation buttons to the things you do every day, with up to 10 actions per button. Control music, open apps, run Tasker tasks, and build shortcuts that change with the app you're using.",
     "shortDescription": "Map your Android device's buttons to the things you do every day, with up to 10 actions per button. Control music, open apps, and build shortcuts that change with the app you're using.",
     "os": "Android 8 or later",
     "package": "com.threestars.keystar",
-    "apk": "KeyStar 2.11.apk",
+    "apk": "KeyStar 2.2.apk",
     "paid": "Power and navigation button mapping",
     "compatibility": [
       [
@@ -63,14 +63,14 @@
   },
   "penstar": {
     "name": "PenStar",
-    "version": "2.61",
+    "version": "2.7",
     "subtitle": "S Pen Button Mapper",
     "title": "Air Actions, wherever.",
     "description": "Use Air Actions on any Android device with PenStar. No root needed. Customise all 14 S Pen clicks and gestures on a per-app basis to do whatever you want.",
     "shortDescription": "Use Air Actions on any Android device with PenStar. Customise all 14 S Pen clicks and gestures on a per-app basis to do whatever you want.",
     "os": "Android 8 or later",
     "package": "com.threestars.penstar",
-    "apk": "PenStar 2.61.apk",
+    "apk": "PenStar 2.7.apk",
     "paid": "More than two App Actions",
     "compatibility": [
       [
